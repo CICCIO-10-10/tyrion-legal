@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tyrion Clips Studio</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; }
+        h1 { color: #1a1a1a; }
+        h2 { color: #333; margin-top: 24px; }
+        p { margin: 12px 0; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy</h1>
+    <p><strong>Last updated:</strong> November 29, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>Tyrion Clips Studio is a local video production and publishing tool. It runs on the user's machine and does not collect or transmit personal data to external servers, except when publishing content to social platforms via their official APIs.</p>
+
+    <h2>2. Data Storage</h2>
+    <p>All data is stored locally on the user's machine:</p>
+    <ul>
+        <li>Video projects and clips: stored in the local workspace directory</li>
+        <li>OAuth tokens: stored in %LOCALAPPDATA%\Tyrion\secrets\ (encrypted by the OS)</li>
+        <li>Configuration: stored in local .env files</li>
+        <li>Publication history: stored in local JSON files</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>When publishing content, Tyrion Clips Studio communicates with:</p>
+    <ul>
+        <li><strong>YouTube</strong>: via YouTube Data API v3 (OAuth 2.0)</li>
+        <li><strong>TikTok</strong>: via TikTok Content Posting API (OAuth 2.0)</li>
+        <li><strong>Instagram</strong>: via instagrapi (session-based)</li>
+        <li><strong>Content Rewards</strong>: via browser automation (user-authenticated)</li>
+    </ul>
+    <p>Credentials are stored locally and are never shared with third parties.</p>
+
+    <h2>4. Data Sharing</h2>
+    <p>Tyrion Clips Studio does not share, sell, or transmit personal data to any third party. Data is only sent to social platforms when the user explicitly initiates a publication.</p>
+
+    <h2>5. Data Retention</h2>
+    <p>All data remains on the user's machine. Users can delete their data at any time by removing the application and its associated files.</p>
+
+    <h2>6. Contact</h2>
+    <p>For questions about this privacy policy, contact the application owner.</p>
+</body>
+</html>
+PYEOF
